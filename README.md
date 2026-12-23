@@ -1,24 +1,20 @@
-# Angular student CRUD SPA
+# CRUD by Angular
 
-A generated Angular 17 workspace with two applications, `admin` and `user`. Both are the Angular CLI scaffold, unmodified.
+An Angular 17 workspace with two applications, `admin` and `user`.
 
-## What is in here
+## admin
 
-- `projects/admin` and `projects/user` - two generated applications in one workspace.
-- `angular.json` - the workspace that builds both.
-- `serve:ssr:admin` and `serve:ssr:user` scripts, because SSR was enabled when the workspace was generated.
+A working tasks CRUD demo: add, edit, toggle and delete tasks against an in-memory store. Nothing is sent to a server, and a reload starts the list over.
 
-## What it actually is
+- `projects/admin/src/app/app.component.ts` - the whole screen: template, styles and the in-memory store.
+- Built output is committed in `docs/` and served from GitHub Pages: https://ziadtaham.github.io/angular-student-crud-spa/
+- Rebuild with `npx ng build admin --base-href=/angular-student-crud-spa/ --output-path=dist/ascrud --ssr=false --prerender=false`, then copy `dist/ascrud/browser/*` into `docs/`.
 
-The name says CRUD; the code does not contain it. Both applications are the default scaffold: one component, an empty `routes` array in each project, and the stock welcome template. The `admin` and `user` templates are byte-identical (19,903 bytes each). There are no services, no HTTP calls, and no stored records.
+## user
 
-`angular-student-crud-spa` is a generated Angular 17 workspace, not a finished CRUD app.
+The Angular CLI scaffold, unmodified. It is not deployed.
 
-## What it is not
+## What this is not
 
-- No backend, no persistence, no CRUD screens.
-- The other repository in this account with the same name shape (`crudbyangular`) carries the same 42 files. Neither adds anything to the other.
-
-## Running it
-
-`npm install`, then `npm start`.
+- No backend, no persistence, no authentication.
+- `projects/admin/src/app/app.component.html` is left over from the scaffold and is no longer referenced; the component uses an inline template.
